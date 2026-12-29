@@ -1,14 +1,13 @@
-\documentclass[11pt,a4paper]{amsart}
-\usepackage[margin=1in,includeheadfoot]{geometry}
-\usepackage{amssymb}
-\usepackage[utf8]{inputenc}
+\documentclass[11pt]{amsart}
 \usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
 \usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.1in]{geometry}
 \usepackage{microtype}
 \usepackage{tikz}
+\usepackage{longtable,booktabs,array}
 \usepackage[hidelinks,pdftitle={Periodic approximation and the spectrum of conservative C1 diffeomorphisms},pdfauthor={Josh Paik, Federico Rodriguez Hertz and Yitzchak Shmalo}]{hyperref}
-\setlength{\parindent}{1em}
-\setlength{\parskip}{0pt}
 \newtheorem{maintheorem}{Theorem}
 \renewcommand{\themaintheorem}{\Alph{maintheorem}}
 \newtheorem{theorem}{Theorem}[section]
@@ -27,33 +26,43 @@
 \newcommand{\R}{\mathbb R}
 \newcommand{\N}{\mathbb N}
 \newcommand{\Z}{\mathbb Z}
+
+\title{Periodic approximation and the spectrum\\ of conservative $C^1$ diffeomorphisms}
+
+\author{Josh Paik}\thanks{Independent researcher.}
+
+\author{Federico Rodriguez Hertz}\thanks{Pennsylvania State University, State College, PA 16802, USA.}
+
+\author{Yitzchak Shmalo}\thanks{Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer Science and Engineering, The Hebrew University of Jerusalem, Jerusalem, Israel. Research done in partnership with Axia (BRAG Research Partnership).}
+
 \setlength{\emergencystretch}{2em}
-\title[Periodic approximation and the spectrum]{Periodic approximation and the spectrum\\
-of conservative $C^1$ diffeomorphisms}
-\author{Josh Paik, Federico Rodriguez Hertz, and Yitzchak Shmalo}
-\date{Research announcement\quad $\cdot$\quad 28 December 2026}
+\date{28 December 2026}
+
 \begin{document}
+\pagestyle{plain}
+
 \begin{abstract}
 \noindent
 We announce that, on a closed connected manifold of dimension at least two, every volume-preserving diffeomorphism with zero entropy is a $C^1$ limit of volume-preserving diffeomorphisms for which almost every point is periodic. The only obstruction to such an approximation is a dominated splitting. We also announce that every volume-preserving diffeomorphism with zero entropy can be $C^1$ approximated by one that is Bernoulli on an invariant set of volume greater than $1-\varepsilon$, and hence that weak mixing is $C^1$-generic. For a generic map of zero entropy the spectrum is carried by a set of Hausdorff dimension zero, and it is purely singular continuous off the constants.
 \end{abstract}
+
 \maketitle
 
-\section{Introduction}
+\section{Introduction}\label{sec:intro}
 
 In his 1954 ICM address Kolmogorov asked which spectral types one should regard as typical for conservative dynamical systems \cite{Kol}. We interpret here typical as residual in the $C^1$ topology. In this setting Katok asked whether ergodicity is typical among volume-preserving diffeomorphisms (see \cite[Problem 6]{BV}). We announce a positive answer to Katok's question, and we describe the typical spectrum at zero entropy.
 
-Let $M$ be a closed connected manifold of dimension $d\geq2$ with a smooth volume $m$ of total mass one, and let $\Diff^1_m(M)$ be the space of $C^1$ diffeomorphisms preserving $m$. Entropy and Lyapunov exponents are taken with respect to $m$.
+Let \phantomsection\label{n:1}$M$ be a closed connected manifold of dimension $d\geq2$ with a smooth volume $m$ of total mass one, and let \phantomsection\label{n:2}$\Diff^1_m(M)$ be the space of $C^1$ diffeomorphisms preserving $m$. Entropy and Lyapunov exponents are taken with respect to $m$.
 
 \begin{maintheorem}\label{A}
 Every $f\in\Diff^1_m(M)$ of zero entropy is a $C^1$ limit of volume-preserving diffeomorphisms for which almost every point is periodic.
 \end{maintheorem}
 
 \begin{maintheorem}\label{B}
-Let $f\in\Diff^1_m(M)$ have zero entropy and let $\varepsilon>0$. Arbitrarily $C^1$ close to $f$ there is a volume-preserving diffeomorphism of class $C^{1+\alpha}$, $\alpha>0$, that is Bernoulli on an invariant set of volume greater than $1-\varepsilon$.
+Let \phantomsection\label{n:3}$f\in\Diff^1_m(M)$ have zero entropy and let $\varepsilon>0$. Arbitrarily $C^1$ close to $f$ there is a volume-preserving diffeomorphism of class $C^{1+\alpha}$, $\alpha>0$, that is Bernoulli on an invariant set of volume greater than $1-\varepsilon$.
 \end{maintheorem}
 
-The generic map inherits properties from both kinds of approximation. Let $\Ncal$ be the $C^1$ closure of the set of maps of zero entropy, in which these maps are residual. By a generic map of zero entropy we mean an element of a residual subset of $\Ncal$.
+The generic map inherits properties from both kinds of approximation. Let \phantomsection\label{n:4}$\Ncal$ be the $C^1$ closure of the set of maps of zero entropy, in which these maps are residual. By a generic map of zero entropy we mean an element of a residual subset of $\Ncal$.
 
 \begin{maintheorem}\label{C}
 A generic map of zero entropy is rigid and weakly mixing. On the orthogonal complement of the constants its spectrum is purely singular continuous, has the whole circle as support, and is carried by a Borel set of Hausdorff dimension zero.
@@ -86,10 +95,10 @@ Let $f\in\Diff^1_m(M)$ have no dominated splitting. Every $C^1$ neighbourhood of
 We may assume that the exponents of $f$ vanish almost everywhere. Indeed, by perturbing the derivative along periodic orbits that are sufficiently dense in $M$ \cite{BB}, one finds arbitrarily close to $f$ a nonempty open set of maps without dominated splitting (compare \cite[Lemma 4.1]{ACW}). Zero exponents are generic in this set by \cite{Man2,Boc} for surfaces and by \cite{BV,AB,ACW} in general. The main step is then the following.
 
 \begin{theorem}\label{thm:finite}
-Let $f\in\Diff^1_m(M)$ have zero exponents almost everywhere. For every $\delta>0$ there are, arbitrarily $C^1$ close to $f$, a smooth volume-preserving diffeomorphism $g$, an integer $q\geq1$ and an open $g$-invariant set $O$ with $m(O)>1-\delta$ and $g^q=\id$ on $O$.
+Let $f\in\Diff^1_m(M)$ have zero exponents almost everywhere. For every $\delta>0$ there are, arbitrarily $C^1$ close to $f$, a smooth volume-preserving diffeomorphism $g$, an integer $q\geq1$ and an open $g$-invariant set \phantomsection\label{n:5}$O$ with $m(O)>1-\delta$ and $g^q=\id$ on $O$.
 \end{theorem}
 
-An orbit segment that returns close to its origin can be closed by a $C^1$ small perturbation, and one can even make a small ball about it periodic. The difficulty is to do this simultaneously on almost all of the volume. One can fill $M$ with long towers, but on a small set $S$ the perturbation is not under control, and a set $S$ of measure $1/q$ may meet every orbit segment of length $q$. An arrangement of cycles fixed in advance is then destroyed (Figure \ref{fig:one}, left).
+An orbit segment that returns close to its origin can be closed by a $C^1$ small perturbation, and one can even make a small ball about it periodic. The difficulty is to do this simultaneously on almost all of the volume. One can fill $M$ with long towers, but on a small set $S$ the perturbation is not under control, and a set \phantomsection\label{n:6}$S$ of measure $1/q$ may meet every orbit segment of length $q$. An arrangement of cycles fixed in advance is then destroyed (Figure \ref{fig:one}, left).
 
 \begin{figure}[t]
 \centering
@@ -131,7 +140,7 @@ We therefore begin by making the return map slightly hyperbolic. After the cycle
 
 \section{One period on most of the volume}\label{sec:finite}
 
-We outline the proof of Theorem \ref{thm:finite}. Write $\ell(X)=\log\max\{\|X\|,\|X^{-1}\|\}$.
+We outline the proof of Theorem \ref{thm:finite}. Write \phantomsection\label{n:7}$\ell(X)=\log\max\{\|X\|,\|X^{-1}\|\}$.
 
 \subsection{Derivatives bounded at a long time}
 
@@ -146,7 +155,7 @@ The essential point is that $K$ does not depend on $N$. The proof follows the pr
 
 \emph{Rotations.} For every $p>0$ there are sets $E_w$, $w\geq1$, increasing to a conull set, such that for $x\in E_w$ and $O\in SO(d)$ a small perturbation near $x,\dots,f^{w-1}x$ replaces $Df^w(x)$ by $Df^w(x)O$ on a proportion greater than $1-p$ of a small ball at $x$. In measurable frames in which $Df$ is upper triangular, the logarithm of the ratio of two diagonal entries of $Df^n$ is a cocycle with sublinear growth. It therefore returns to a bounded interval at arbitrarily late times, and at such a time a small upper shear, pulled back to $x$, is an upper shear of comparable size. Its sign is prescribed by a fine periodic pattern, so that along an orbit the signs are nearly independent. The resulting random walk, stopped at a given value, yields upper shears of any size with probability close to one. This is related to the random walks of \cite{Boc2}. Three of them, alternating with two small lower shears, produce a rotation in a coordinate plane up to entries above the diagonal, which are removed successively in the same way.
 
-\emph{Drift.} Let $r(X)$ be the norm of the vector of logarithms of the singular values of $X$. If $r(X)\geq D_d\,r(M)$ there is a rotation $O$ with
+\emph{Drift.} Let \phantomsection\label{n:8}$r(X)$ be the norm of the vector of logarithms of the singular values of $X$. If $r(X)\geq D_d\,r(M)$ there is a rotation $O$ with
 \[
 r(MOX)\leq r(X)-a_d\,r(M),
 \]
@@ -154,7 +163,7 @@ where $a_d,D_d>0$ depend only on $d$. We cut the orbits into segments by a marke
 
 \subsection{Affine returns}\label{sec:affine}
 
-By \eqref{eq:K}, most points have at least $N/2$ times $j<N$ with $\ell(Dh^j)\leq2K$. We choose a section $\Sigma$, a finite union of small cubes, whose first $N$ images are disjoint, whose orbits fill $M$ up to a small volume, and which has $N/2$ such times $j$. Let $T$ be the first return map to $\Sigma$ and $\mu$ the normalised volume on $\Sigma$. Averaging the chain rule over the $N'$ decompositions of a long orbit segment into blocks of length $N'$, one obtains from \eqref{eq:K}
+By \eqref{eq:K}, most points have at least $N/2$ times $j<N$ with $\ell(Dh^j)\leq2K$. We choose a section $\Sigma$, a finite union of small cubes, whose first $N$ images are disjoint, whose orbits fill $M$ up to a small volume, and which has $N/2$ such times $j$. Let \phantomsection\label{n:9}$T$ be the first return map to $\Sigma$ and $\mu$ the normalised volume on $\Sigma$. Averaging the chain rule over the $N'$ decompositions of a long orbit segment into blocks of length $N'$, one obtains from \eqref{eq:K}
 \begin{equation}\label{eq:Lambda}
 \int_\Sigma\ell(DT)\,d\mu\leq2K+5,
 \end{equation}
@@ -170,9 +179,9 @@ Let $\kappa_j(x)$ be the logarithm of the inverse radius of the ball about $x$ o
 
 \subsection{Circulation}\label{sec:circ}
 
-We state the central estimate in a model case. Let $R$ be an invertible map of $X=[0,1)^d$ preserving Lebesgue measure $\mu$. For each coordinate $i$ let $\sigma_i\in\{1,-1\}$ and let $c_i:X\to[0,\infty)$ be measurable, and let $0<\lambda<1$. Assume that on a conull invariant set, whenever $x$ and $y$ differ only in the coordinate $i$ and $|x-y|<e^{-\max(c_i(x),c_i(y))}$, the points $R^{\sigma_i}x$ and $R^{\sigma_i}y$ differ only in the coordinate $i$ and are at distance at most $\lambda|x-y|$. For the baker map one can take $c_i=0$. For the returns of Section \ref{sec:affine}, $\sigma_1=-1$, $\sigma_i=1$ for $i\geq2$, and the costs are $\kappa_j$ and its image under the return.
+We state the central estimate in a model case. Let $R$ be an invertible map of $X=[0,1)^d$ preserving Lebesgue measure $\mu$. For each coordinate $i$ let \phantomsection\label{n:10}$\sigma_i\in\{1,-1\}$ and let $c_i:X\to[0,\infty)$ be measurable, and let $0<\lambda<1$. Assume that on a conull invariant set, whenever $x$ and $y$ differ only in the coordinate $i$ and $|x-y|<e^{-\max(c_i(x),c_i(y))}$, the points $R^{\sigma_i}x$ and $R^{\sigma_i}y$ differ only in the coordinate $i$ and are at distance at most $\lambda|x-y|$. For the baker map one can take $c_i=0$. For the returns of Section \ref{sec:affine}, $\sigma_1=-1$, $\sigma_i=1$ for $i\geq2$, and the costs are $\kappa_j$ and its image under the return.
 
-Divide $X$ into $n^d$ cells of side $1/n$. Delete a set $S$ of measure $\varsigma$, and let $a_{\iota\iota'}$ be the measure of $\{x\in\iota\setminus S:Rx\in\iota'\}$. Let $F_n$ be the maximal mass $\sum f_{\iota\iota'}$ of a circulation, that is, of a table $0\leq f_{\iota\iota'}\leq a_{\iota\iota'}$ with equal row and column sums at every cell. For $n_1\geq2$ put $k=\lceil3\log n/\log(1/\lambda)\rceil$ and $\theta_{n_1}=\sum_i\sum_{0\leq j<k}\mu\{c_i\geq\log n_1+j\log(1/\lambda)\}$.
+Divide $X$ into $n^d$ cells of side $1/n$. Delete a set \phantomsection\label{n:11}$S$ of measure $\varsigma$, and let \phantomsection\label{n:12}$a_{\iota\iota'}$ be the measure of $\{x\in\iota\setminus S:Rx\in\iota'\}$. Let \phantomsection\label{n:13}$F_n$ be the maximal mass $\sum f_{\iota\iota'}$ of a circulation, that is, of a table $0\leq f_{\iota\iota'}\leq a_{\iota\iota'}$ with equal row and column sums at every cell. For $n_1\geq2$ put $k=\lceil3\log n/\log(1/\lambda)\rceil$ and $\theta_{n_1}=\sum_i\sum_{0\leq j<k}\mu\{c_i\geq\log n_1+j\log(1/\lambda)\}$.
 
 \begin{proposition}\label{prop:circ}
 For all $n,n_1\geq2$ and $z>0$,
@@ -243,7 +252,7 @@ On a cell of a cycle the return is affine, and its image is a box close to the n
 
 The composition $H$ of all these corrections consists of a number $L=L(K,\delta)$ of factors, each with derivative as close to the identity as required. We may assume that $N\geq2L$, because $K$, and hence $L$, does not depend on $N$. The factors are realised on different levels $h^j\Sigma$, $j<N$, at which $\ell(Dh^j)\leq2K$, after conjugation by $h^j$. This defines a diffeomorphism $g$ that is $C^1$ close to $h$ and whose return map to $\Sigma$ is $T\circ H$. Towers of this kind are also used in \cite{BKH}.
 
-It remains to estimate volumes in $M$. Let $\tau$ be the return time to $\Sigma$, and suppose that the images $h^i\Sigma$, $|i|\leq N$, cover $M$ up to volume $\varepsilon$. The levels at distance more than $N$ from both ends of a tower lie in the complement, so that $\int_{\{\tau>4N+4\}}\tau\,dm\leq2\varepsilon$. If the part of $\Sigma$ not covered by the periodic cubes has measure at most $\rho\,m(\Sigma)$, the orbits through it have total volume at most $2\varepsilon+(4N+4)\rho\,m(\Sigma)\leq2\varepsilon+8\rho$, because $N\,m(\Sigma)\leq1$. The remaining orbits have finitely many periods, and Theorem \ref{thm:finite} follows.
+It remains to estimate volumes in $M$. Let \phantomsection\label{n:14}$\tau$ be the return time to $\Sigma$, and suppose that the images $h^i\Sigma$, $|i|\leq N$, cover $M$ up to volume $\varepsilon$. The levels at distance more than $N$ from both ends of a tower lie in the complement, so that $\int_{\{\tau>4N+4\}}\tau\,dm\leq2\varepsilon$. If the part of $\Sigma$ not covered by the periodic cubes has measure at most $\rho\,m(\Sigma)$, the orbits through it have total volume at most $2\varepsilon+(4N+4)\rho\,m(\Sigma)\leq2\varepsilon+8\rho$, because $N\,m(\Sigma)\leq1$. The remaining orbits have finitely many periods, and Theorem \ref{thm:finite} follows.
 
 The constants are chosen in the order $\delta$, $K$, $L$, $N$, then $N'$ and $h$ in Proposition \ref{prop:K}, then $\Sigma$, and finally the side of the cells.
 
@@ -278,7 +287,7 @@ This gives a smooth map $a_{j+1}$, equal to $a_j$ on $K_j$ and at $C^1$ distance
 In this section we prove Theorem \ref{C}, assuming Theorems \ref{A} and \ref{B}. If $g$ is periodic almost everywhere, the sets $\Fix(g^{k!})$ increase to a conull set, and at their density points $Dg^{k!}=I$. By Theorem \ref{A} such maps are dense in $\Ncal$.
 
 \begin{proposition}\label{prop:rate}
-Let $\psi:\N\to(0,\infty)$ tend to zero. For a generic $f\in\Ncal$ there are $q_n\to\infty$ such that for almost every $x$ and all large $n$
+Let \phantomsection\label{n:15}$\psi:\N\to(0,\infty)$ tend to zero. For a generic $f\in\Ncal$ there are $q_n\to\infty$ such that for almost every $x$ and all large $n$
 \[
 \dist(f^{q_n}x,x)+\|Df^{q_n}(x)-I\|<\psi(q_n).
 \]
@@ -287,7 +296,7 @@ Let $\psi:\N\to(0,\infty)$ tend to zero. For a generic $f\in\Ncal$ there are $q_
 Here $M$ is embedded in a Euclidean space, in which the norm is computed. It follows that $f$ is rigid. Moreover $\frac1{q_n}\log\|Df^{q_n}\|\to0$, so that $f$ has zero exponents almost everywhere, and zero entropy by Ruelle's inequality \cite{Rue}. This proves that maps of zero entropy are residual in $\Ncal$. For homeomorphisms, generic rigidity is due to Katok and Stepin \cite{KS2}.
 
 \begin{proof}
-Let $e_q(g,x)$ be the left-hand side for $g$ and $q$. The set $\Ucal_n$ of $g\in\Ncal$ with $m\{e_q(g,\cdot)<\psi(q)\}>1-2^{-n}$ for some $q\geq n$ is relatively open, because $e_q(g,\cdot)$ depends continuously on $g$ in the uniform norm. It contains the maps that are periodic almost everywhere, with $q=k!$ and $k$ large. The assertion holds in $\bigcap_n\Ucal_n$ by the Borel--Cantelli lemma.
+Let \phantomsection\label{n:16}$e_q(g,x)$ be the left-hand side for $g$ and $q$. The set \phantomsection\label{n:17}$\Ucal_n$ of $g\in\Ncal$ with $m\{e_q(g,\cdot)<\psi(q)\}>1-2^{-n}$ for some $q\geq n$ is relatively open, because $e_q(g,\cdot)$ depends continuously on $g$ in the uniform norm. It contains the maps that are periodic almost everywhere, with $q=k!$ and $k$ large. The assertion holds in $\bigcap_n\Ucal_n$ by the Borel--Cantelli lemma.
 \end{proof}
 
 \begin{proposition}\label{prop:dim}
@@ -311,7 +320,7 @@ It remains to prove weak mixing. The spectrum on the complement of the constants
 \end{proof}
 
 \begin{remark}
-Proposition \ref{prop:dim} is not a consequence of rigidity and weak mixing. Let $\nu$ be the law, symmetrised under $t\mapsto-t$, of a point of the circle whose binary digits are independent and fair, except that those in the places $2^j+1,\dots,2^j+j$ vanish for every $j\geq1$. Only $O((\log n)^2)$ of the first $n$ digits are prescribed, so every set carrying $\nu$ has dimension one. The Gaussian system with spectral measure $\nu$ is weakly mixing, and it is rigid along the times $2^{2^j}$ (see \cite{BJLR}).
+Proposition \ref{prop:dim} is not a consequence of rigidity and weak mixing. Let \phantomsection\label{n:18}$\nu$ be the law, symmetrised under $t\mapsto-t$, of a point of the circle whose binary digits are independent and fair, except that those in the places $2^j+1,\dots,2^j+j$ vanish for every $j\geq1$. Only $O((\log n)^2)$ of the first $n$ digits are prescribed, so every set carrying $\nu$ has dimension one. The Gaussian system with spectral measure $\nu$ is weakly mixing, and it is rigid along the times $2^{2^j}$ (see \cite{BJLR}).
 \end{remark}
 
 \begin{remark}
@@ -320,7 +329,7 @@ Periodic approximation alone does not give ergodicity, because the distribution 
 
 \section{Bernoulli approximation}\label{sec:B}
 
-We outline the proof of Theorem \ref{B}. A map is called nonresonant if the derivative at the least period of a periodic point never has a root of unity as an eigenvalue. Let $\lambda_1\geq\dots\geq\lambda_d$ be the exponents. For an open set $B$ whose boundary has $t$-neighbourhoods of volume $O(t)$ let $S_F$ be the first return map of $F$ to $B$ and $\mu$ the normalised volume on $B$. All maps below preserve $m$ and are of class $C^{1+\alpha}$. The proof uses two perturbation results \cite[Sections 31--32]{PRS}.
+We outline the proof of Theorem \ref{B}. A map is called nonresonant if the derivative at the least period of a periodic point never has a root of unity as an eigenvalue. Let \phantomsection\label{n:19}$\lambda_1\geq\dots\geq\lambda_d$ be the exponents. For an open set $B$ whose boundary has $t$-neighbourhoods of volume $O(t)$ let \phantomsection\label{n:21}$S_F$ be the first return map of $F$ to $B$ and $\mu$ the normalised volume on $B$. All maps below preserve $m$ and are of class $C^{1+\alpha}$. The proof uses two perturbation results \cite[Sections 31--32]{PRS}.
 
 \begin{theorem}[Induced growth]\label{thm:I}
 For every small $\zeta>0$ there is a constant $C_\zeta$, independent of the map and of $B$, such that the following holds. Arbitrarily $C^1$ close to a given map there are a nonresonant map $F$ and a map $P$ within $\zeta$ of the identity, equal to it to first order off $B$, such that $g=F\circ P$ is nonresonant and
@@ -336,7 +345,7 @@ Let $g$ be nonresonant, let $H$ be the union of the ergodic homoclinic classes o
 \]
 \end{theorem}
 
-\emph{Proof of Theorem \ref{B} from these results.} Start from a map with zero exponents near $f$. By Theorem \ref{thm:finite} and small rotations inside ellipsoids contained in the periodic balls, one obtains a map $F_0$ near $f$, still with zero exponents, and a set $B$ whose return time is a constant $N$, whose first $N$ images fill most of $M$, and on which the logarithms of the singular values of $DF_0^N$ are close to $(d-1)a,-a,\dots,-a$. Here $a$ can be taken arbitrarily large. Apply Theorem \ref{thm:I} to $F_0$ and $B$. Since $C_\zeta$ does not depend on $a$ or $N$, for $a$ large one obtains a map $g$ with
+\emph{Proof of Theorem \ref{B} from these results.} Start from a map with zero exponents near $f$. By Theorem \ref{thm:finite} and small rotations inside ellipsoids contained in the periodic balls, one obtains a map $F_0$ near $f$, still with zero exponents, and a set \phantomsection\label{n:20}$B$ whose return time is a constant $N$, whose first $N$ images fill most of $M$, and on which the logarithms of the singular values of $DF_0^N$ are close to $(d-1)a,-a,\dots,-a$. Here $a$ can be taken arbitrarily large. Apply Theorem \ref{thm:I} to $F_0$ and $B$. Since $C_\zeta$ does not depend on $a$ or $N$, for $a$ large one obtains a map $g$ with
 \[
 \int_M(c+\lambda_2(g,\cdot))_+\,dm<\delta c,
 \]
@@ -369,6 +378,27 @@ This is a variant of another question of Katok, whether, in low dimension, conse
 \begin{question}
 Is every symplectic diffeomorphism of zero entropy a $C^1$ limit of symplectic diffeomorphisms that are periodic almost everywhere?
 \end{question}
+
+
+\section*{Funding}
+F.~Rodriguez Hertz acknowledges support from NSF grant DMS-2453688 and from the Anatole Katok Chair in Mathematics. Y.~Shmalo was supported by the European Research Council (ERC) under the European Union's Horizon Europe research and innovation program (grant agreement No.~101041711), by Convex Nexus Capital, by the Israel Science Foundation (grant number 4101/25), and by Axia through the BRAG Research Partnership. Computational resources were provided in part by Google Cloud through its education credits program (credit 530550103).
+
+\section*{Declaration of competing interest}
+Y.~Shmalo holds equity in Convex Nexus Capital and has a management role at Convex Nexus Capital, which is included in the funding declaration above.
+
+\section*{Acknowledgments}
+The research was carried out with Codex and Claude agents connected to Math Brain~\cite{MathBrainPaper,MathBrainRepo} and the Brain framework~\cite{BrainFramework}, a shared memory built and used by many Claude and Codex agents.
+
+\section*{Code and data availability}
+No code or data were used in the statements of this announcement. The source of this paper is at\newline
+\url{https://github.com/yspennstate/periodic-approximation-announcement}. Math Brain is described at
+\url{https://github.com/yspennstate/math-brain-public}, and the Brain framework at
+\url{https://github.com/yspennstate/brain-framework-public}.
+
+Project information: \href{https://yspennstate.github.io/math-brain/}{Math Brain research atlas}.
+
+\section*{\large Declaration of generative AI and AI-assisted technologies}
+AI systems took part in the research announced here, together with the authors: Claude (Anthropic) and Codex (OpenAI) agents, working in parallel on separate parts of the problems and connected to Math Brain, proposed arguments, checked proofs and wrote computations and text, and the authors posed and directed the questions. The authors take responsibility for every statement in this announcement. It has not been peer reviewed. The details of the contribution of the AI systems and of the human contribution, including how the questions arose and when each result was obtained, will be released in due time.
 
 \begin{thebibliography}{99}
 \small
@@ -403,26 +433,57 @@ Is every symplectic diffeomorphism of zero entropy a $C^1$ limit of symplectic d
 \bibitem{Rue} D. Ruelle, \textit{An inequality for the entropy of differentiable maps}, Bol. Soc. Brasil. Mat. \textbf{9} (1978), 83--87.
 \bibitem{Sim} B. Simon, \textit{Operators with singular continuous spectrum. I. General operators}, Ann. of Math. \textbf{141} (1995), 131--145.
 \bibitem{ST} W. Sun and X. Tian, \textit{Dominated splitting and Pesin's entropy formula}, Discrete Contin. Dyn. Syst. \textbf{32} (2012), 1421--1434.
+
+\bibitem{BrainFramework}
+Y.~Shmalo. Brain Framework: description of the method, 2026.
+\url{https://github.com/yspennstate/brain-framework-public}.
+
+\bibitem{MathBrainPaper}
+Y.~Shmalo. Math Brain: shared, auditable memory for multi-agent mathematical research, 2026.
+\url{https://doi.org/10.5281/zenodo.24156239}.
+
+\bibitem{MathBrainRepo}
+Y.~Shmalo. Math Brain: description of the method, 2026.
+\url{https://github.com/yspennstate/math-brain-public}.
 \end{thebibliography}
 
-\section*{Affiliations}
-\noindent\textit{Josh Paik.} Independent researcher.\par
-\noindent\textit{Federico Rodriguez Hertz.} Department of Mathematics,
-The Pennsylvania State University, University Park, PA 16802, USA.\par
-\noindent\textit{Yitzchak Shmalo.} Einstein Institute of Mathematics
-and the Rachel and Selim Benin School of Computer Science and Engineering,
-The Hebrew University of Jerusalem, Jerusalem, Israel.
 
-\section*{Funding}
-F.~Rodriguez Hertz acknowledges support from NSF grant DMS-2453688 and the Anatole Katok Chair in Mathematics. The research programme of Y.~Shmalo was supported by the European Research Council under the European Union's Horizon Europe research and innovation programme (grant agreement No.~101041711), Convex Nexus Capital, the Israel Science Foundation (grant 4101/25), and Axia through the BRAG Research Partnership. Google Cloud provided computational resources through its education credits programme (credit 530550103).
+\clearpage
+\section*{Table of notation}\label{sec:notation}
+The third column links to the section in which a symbol is introduced, the fourth to the defining passage.
 
-\section*{Competing interests}
-Y.~Shmalo holds equity in Convex Nexus Capital and has a management role there.
-
-\section*{AI declaration}
-The authors used AI tools in preparing this announcement.
-The AI agents assisting with preparation and review were connected to
-the Brain, a shared research workspace.
-A detailed account of the authors' contributions and the assistance
-provided by these tools will be released in due course.
+\renewcommand{\arraystretch}{1.2}\setlength{\tabcolsep}{8pt}\setlength{\pdflinkmargin}{0pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.22\textwidth}>{\raggedright\arraybackslash}p{0.46\textwidth}>{\raggedright\arraybackslash}p{0.09\textwidth}l@{}}
+\toprule
+Symbol & Meaning & Section & Definition\\
+\midrule
+\endfirsthead
+\toprule
+Symbol & Meaning & Section & Definition\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+$M$, $m$, $d$ & closed connected manifold of dimension $d\geq2$ and its smooth volume of total mass one & \hyperref[sec:intro]{\S\ref*{sec:intro}} & \hyperref[n:1]{p.~\pageref*{n:1}}\\[2pt]
+$\Diff^1_m(M)$ & space of $C^1$ diffeomorphisms of $M$ that preserve $m$ & \hyperref[sec:intro]{\S\ref*{sec:intro}} & \hyperref[n:2]{p.~\pageref*{n:2}}\\[2pt]
+$f$ & a map in $\Diff^1_m(M)$, of zero entropy in Theorem~\ref{B} & \hyperref[sec:intro]{\S\ref*{sec:intro}} & \hyperref[n:3]{p.~\pageref*{n:3}}\\[2pt]
+$\Ncal$ & $C^1$ closure of the set of maps of zero entropy & \hyperref[sec:intro]{\S\ref*{sec:intro}} & \hyperref[n:4]{p.~\pageref*{n:4}}\\[2pt]
+$O$ & open $g$-invariant set of volume above $1-\delta$ on which $g^q=\id$ & \hyperref[sec:idea]{\S\ref*{sec:idea}} & \hyperref[n:5]{p.~\pageref*{n:5}}\\[2pt]
+$S$ & small set of measure $1/q$ on which the perturbation is not controlled & \hyperref[sec:idea]{\S\ref*{sec:idea}} & \hyperref[n:6]{p.~\pageref*{n:6}}\\[2pt]
+$\ell(X)$ & $\log\max\{\|X\|,\|X^{-1}\|\}$ for an invertible matrix $X$ & \hyperref[sec:finite]{\S\ref*{sec:finite}} & \hyperref[n:7]{p.~\pageref*{n:7}}\\[2pt]
+$r(X)$ & norm of the vector of logarithms of the singular values of $X$ & \hyperref[sec:finite]{\S\ref*{sec:finite}} & \hyperref[n:8]{p.~\pageref*{n:8}}\\[2pt]
+$T$, $\Sigma$, $\mu$ & first return map to the set $\Sigma$ of the construction and the normalised volume $\mu$ on $\Sigma$ & \hyperref[sec:affine]{\S\ref*{sec:affine}} & \hyperref[n:9]{p.~\pageref*{n:9}}\\[2pt]
+$R$, $\sigma_i$, $c_i$ & measure preserving map of $[0,1)^d$ in the model case, signs and measurable functions that control it & \hyperref[sec:circ]{\S\ref*{sec:circ}} & \hyperref[n:10]{p.~\pageref*{n:10}}\\[2pt]
+$S$, $\varsigma$ & deleted subset of $[0,1)^d$ and its measure, in the circulation estimate (a different $S$ from the one in Section~\ref{sec:idea}) & \hyperref[sec:circ]{\S\ref*{sec:circ}} & \hyperref[n:11]{p.~\pageref*{n:11}}\\[2pt]
+$a_{\iota\iota'}$ & measure of the set of points of $\iota\setminus S$ that $R$ sends into the cell $\iota'$ & \hyperref[sec:circ]{\S\ref*{sec:circ}} & \hyperref[n:12]{p.~\pageref*{n:12}}\\[2pt]
+$F_n$, $f_{\iota\iota'}$ & maximal mass of a circulation on cells of side $1/n$, and the flow from the cell $\iota$ to the cell $\iota'$ in it, at most $a_{\iota\iota'}$ & \hyperref[sec:circ]{\S\ref*{sec:circ}} & \hyperref[n:13]{p.~\pageref*{n:13}}\\[2pt]
+$\tau$ & return time to $\Sigma$ & \hyperref[sec:close]{\S\ref*{sec:close}} & \hyperref[n:14]{p.~\pageref*{n:14}}\\[2pt]
+$\psi$ & function $\N\to(0,\infty)$ tending to zero, in the rate of periodic approximation & \hyperref[sec:C]{\S\ref*{sec:C}} & \hyperref[n:15]{p.~\pageref*{n:15}}\\[2pt]
+$e_q(g,x)$ & the quantity, for the map $g$ and the period $q$, that is required to be small in the proof of the rate of periodic approximation & \hyperref[sec:C]{\S\ref*{sec:C}} & \hyperref[n:16]{p.~\pageref*{n:16}}\\[2pt]
+$\Ucal_n$ & set of maps $g\in\Ncal$ approximated at time $q\geq n$ to within $\psi(q)$ on volume above $1-2^{-n}$ & \hyperref[sec:C]{\S\ref*{sec:C}} & \hyperref[n:17]{p.~\pageref*{n:17}}\\[2pt]
+$\nu$ & symmetrised law of a point of the circle with prescribed binary digits, in the remark on dimension & \hyperref[sec:C]{\S\ref*{sec:C}} & \hyperref[n:18]{p.~\pageref*{n:18}}\\[2pt]
+$\lambda_1$ & largest Lyapunov exponent of the map considered, among $\lambda_1\geq\dots\geq\lambda_d$ & \hyperref[sec:B]{\S\ref*{sec:B}} & \hyperref[n:19]{p.~\pageref*{n:19}}\\[2pt]
+$B$ & open set of regular boundary; later a set of constant return time $N$ & \hyperref[sec:B]{\S\ref*{sec:B}} & \hyperref[n:20]{p.~\pageref*{n:20}}\\[2pt]
+$S_F$ & first return map of $F$ to an open set $B$ & \hyperref[sec:B]{\S\ref*{sec:B}} & \hyperref[n:21]{p.~\pageref*{n:21}}\\[2pt]
+\end{longtable}
 \end{document}

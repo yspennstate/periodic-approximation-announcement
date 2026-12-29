@@ -1,0 +1,653 @@
+{
+  "labels": {
+    "n:1": [
+      "1",
+      "1",
+      "section*.1"
+    ],
+    "n:10": [
+      "3.3",
+      "5",
+      "section*.10"
+    ],
+    "n:11": [
+      "3.3",
+      "5",
+      "section*.11"
+    ],
+    "n:12": [
+      "3.3",
+      "5",
+      "section*.12"
+    ],
+    "n:13": [
+      "3.3",
+      "5",
+      "section*.13"
+    ],
+    "n:14": [
+      "3.4",
+      "7",
+      "section*.14"
+    ],
+    "n:15": [
+      "5.1",
+      "8",
+      "section*.15"
+    ],
+    "n:16": [
+      "5",
+      "8",
+      "section*.16"
+    ],
+    "n:17": [
+      "5",
+      "8",
+      "section*.17"
+    ],
+    "n:18": [
+      "5.3",
+      "8",
+      "section*.18"
+    ],
+    "n:19": [
+      "6",
+      "9",
+      "section*.19"
+    ],
+    "n:2": [
+      "1",
+      "1",
+      "section*.2"
+    ],
+    "n:20": [
+      "6",
+      "9",
+      "section*.21"
+    ],
+    "n:21": [
+      "6",
+      "9",
+      "section*.20"
+    ],
+    "n:3": [
+      "B",
+      "1",
+      "section*.3"
+    ],
+    "n:4": [
+      "1",
+      "1",
+      "section*.4"
+    ],
+    "n:5": [
+      "2.2",
+      "3",
+      "section*.5"
+    ],
+    "n:6": [
+      "2",
+      "3",
+      "section*.6"
+    ],
+    "n:7": [
+      "3",
+      "3",
+      "section*.7"
+    ],
+    "n:8": [
+      "3.1",
+      "4",
+      "section*.8"
+    ],
+    "n:9": [
+      "3.2",
+      "4",
+      "section*.9"
+    ],
+    "sec:B": [
+      "6",
+      "9",
+      "section.6"
+    ],
+    "sec:C": [
+      "5",
+      "8",
+      "section.5"
+    ],
+    "sec:affine": [
+      "3.2",
+      "4",
+      "subsection.3.2"
+    ],
+    "sec:circ": [
+      "3.3",
+      "5",
+      "subsection.3.3"
+    ],
+    "sec:close": [
+      "3.4",
+      "6",
+      "subsection.3.4"
+    ],
+    "sec:finite": [
+      "3",
+      "3",
+      "section.3"
+    ],
+    "sec:idea": [
+      "2",
+      "2",
+      "section.2"
+    ],
+    "sec:intro": [
+      "1",
+      "1",
+      "section.1"
+    ]
+  },
+  "pdf": "0447a424ee19957f7af24035a2e88151bc95fe3b541e4c60a05c7c7844e3d385",
+  "review": {
+    "items": {
+      "64:A@sec:affine": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "64:D_p@sec:full": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "64:E@sec:C": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "64:E_s@sec:circ": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "64:H@sec:B": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "64:V_j@sec:B": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "64:W@sec:circ": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "64:\\beta_s@sec:circ": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "64:\\eta_s@sec:circ": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "64:\\kappa_j@sec:affine": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "64:\\varphi@sec:C": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "64:k@sec:circ": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "64:l_s@sec:circ": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "64:n@sec:circ": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "64:u_\\iota@sec:circ": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:A^{-1}": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:B_r": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:C": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:C^0": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:C^1": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:C^2": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:C^\\infty": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:C^r": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:C^{1+\\alpha}": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:C_B": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:C_\\zeta": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:D": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:D_d": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:E_w": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:E_{s+1}": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:F": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:F_0": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:H_j": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:I": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:I_{j,i}": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:J": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:J^2": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:J_U": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:K": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:K_1": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:K_2": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:K_3": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:K_j": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:K_{j+1}": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:L": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:L^2": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:N": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:N'": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:P": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:R^{-1}": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:R^{\\sigma_i}": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:S^L": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:S_g": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:U": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:U_f": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:U_f^n": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:U_g": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:Z": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\Delta_L": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\Fix": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\N": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\R": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\alpha": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\delta": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\diam": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\dist": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\eta": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\gamma": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\id": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\iota": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\iota'": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\lambda": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\lambda_2": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\mathrm{PSL}": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\operatorname{diag}": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\rho": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\sigma_{f,\\varphi}": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\theta_{n_1}": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\varepsilon": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\varrho": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:\\zeta": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:a": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:a_d": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:a_j": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:b_s": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:c": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:d_s": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:e": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:e^{-t}": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:f^n": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:f^w": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:f^{q_n}": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:g^p": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:g^q": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:g^{k!}": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:g_j": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:h": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:h^i": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:h^j": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:h^{N'}": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:i": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:j": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:n^2": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:n^d": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:n^{-2}": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:n^{-3}": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:n^{-\\sigma}": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:n_1": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:n_1^d": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:o": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:p": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:q": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:q_j": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:q_n": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:r_s": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:s": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:t": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:u": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:u_{\\iota'}": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:w": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:w_s": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:w_t": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:y": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      },
+      "70:z": {
+        "reason": "a variable local to the passage that the row cites or to the proof in which it appears, introduced and used there; not a notation of the paper",
+        "row": 0
+      }
+    },
+    "source": "569450a98f3679fa6c0cb234cedd6be6497b9d303027f0828ee36fa43eb15369"
+  },
+  "source": "569450a98f3679fa6c0cb234cedd6be6497b9d303027f0828ee36fa43eb15369",
+  "version": "1.0"
+}
