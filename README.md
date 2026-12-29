@@ -11,7 +11,7 @@ We announce that, on a closed connected manifold of dimension at least two, ever
 
 ## About this announcement
 
-The authors present the statements and outlines of the arguments for discussion. Affiliations, funding, competing interests and the AI declaration appear on page 11.
+The authors state the results and outline the proofs. Affiliations, funding, competing interests and the AI declaration appear on page 11.
 
 ## Building the PDF
 
